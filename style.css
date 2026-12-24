@@ -432,3 +432,38 @@ input[type=number] {
         margin: 10mm
     }
 }
+
+
+/* Mobile navbar: five equal tabs, no sideways scrolling */
+@media screen and (max-width: 700px) {
+    header { padding: 6px 8px }
+
+    .brand { padding: 0; min-height: 40px }
+    .brand b { font-size: 1.7rem }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 2px;
+        width: 100%;
+        overflow: visible;
+        padding: 0;
+    }
+
+    .tab {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 3px;
+        min-height: 56px;
+        padding: 6px 2px;
+        border-radius: 12px;
+        white-space: normal;
+        text-align: center;
+        font-size: .72rem;
+        line-height: 1.15;
+    }
+
+    .tab svg { width: 20px; height: 20px; flex-shrink: 0 }
+
+    .view { scroll-margin-top: 130px }
+}
